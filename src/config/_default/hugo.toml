@@ -1,0 +1,14 @@
+baseURL = 'https://salaah.devnodes.in/'
+languageCode = 'en-us'
+title = 'Salaah - How to Pray in Islam'
+
+defaultContentLanguage = 'en'
+[languages]
+  [languages.en]
+    languageCode = 'en-US'
+    languageName = 'English'
+    weight = 10
+  [languages.ta]
+    languageCode = 'ta-IN'
+    languageName = 'Tamil'
+    weight = 20
